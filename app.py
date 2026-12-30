@@ -29,4 +29,4 @@ if sens == "MYR → EUR":
 else:
     st.metric("Résultat", f"{amount * rate:.2f} MYR")
 
-st.caption(f"1 EUR = {taux:.4f} MYR (taux du {date})")
+st.caption(f"1 EUR = {rate:.4f} MYR (taux du {date})")
